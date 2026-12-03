@@ -7,7 +7,7 @@
 [Download Firefox](https://www.mozilla.org/en-US/firefox/all/#product-desktop-release) / [Download WaveFox](https://github.com/QNetITQ/WaveFox/releases) / [WaveFox Nightly](https://github.com/QNetITQ/WaveFox/tree/WaveFox-Nightly)
 
 <details>
-  <summary>WaveFox Nova v0.9.162</summary>
+  <summary>WaveFox Nova v1.0.162</summary>
 
 - ##### Minimum Requirements
   - Firefox 162
