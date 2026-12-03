@@ -1,8 +1,6 @@
 # *WaveFox Nova*
 
-![WaveFox_Preview](https://github.com/QNetITQ/WaveFox/assets/85301851/268bda8c-b987-45d1-966b-59992c18e66e)
-
-![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=QNetITQ.WaveFox&left_text=My%20Page%20Visitors)
+<img width="1920" height="1080" alt="mycollages-2026-12-03_15-03-23" src="https://github.com/user-attachments/assets/1c22c365-fb69-4965-a68f-17f136cfbd1f" />
 
 ## Installation
 
