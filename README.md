@@ -1,18 +1,16 @@
 # *WaveFox Nova*
 
-![WaveFox_Preview](https://github.com/QNetITQ/WaveFox/assets/85301851/268bda8c-b987-45d1-966b-59992c18e66e)
-
-![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=QNetITQ.WaveFox&left_text=My%20Page%20Visitors)
+<img width="1920" height="1080" alt="mycollages-2026-12-03_15-03-23" src="https://github.com/user-attachments/assets/1c22c365-fb69-4965-a68f-17f136cfbd1f" />
 
 ## Installation
 
 [Download Firefox](https://www.mozilla.org/en-US/firefox/all/#product-desktop-release) / [Download WaveFox](https://github.com/QNetITQ/WaveFox/releases) / [WaveFox Nightly](https://github.com/QNetITQ/WaveFox/tree/WaveFox-Nightly)
 
 <details>
-  <summary>WaveFox Nova v0.9.161</summary>
+  <summary>WaveFox Nova v1.0.162</summary>
 
 - ##### Minimum Requirements
-  - Firefox 161
+  - Firefox 162
   - Windows / MacOS / Linux
 
 - Download the `chrome` folder and put it in your user profile folder
@@ -20,51 +18,30 @@
 
 ## Optional
 
-### User Styles
-Go to the "chrome" folder, add the desired styles to the appropriate files, and enable the key/s specified below. Please note that this files has maximum execution priority. It will overwrite all styles, regardless of selector specificity. I make no guarantees of compatibility and will not resolve any style conflicts you may encounter.
-
-- `WaveFox.HorizontalTabs.UserStyles`
-- `WaveFox.VerticalTabs.UserStyles`
-
-You can also add styles directly to the "userChrome.css". Just do whatever is most convenient for you.
-
-### Tests
-These are very rough options. There's no guarantee they'll make it into the final release.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fbaa8228-ad10-4b41-93c6-cc46e5838a74" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b225ca2-a389-4c3e-86ee-00f8aaaff03c" />
-
-- `WaveFox.VerticalTabs.Tests` > 1 or 2
-
 ### Tab Shapes
-This setting makes tabs one with the browser toolbar. Depends on the corner rounding settings or custom tab shapes.
-<img width="1794" height="103" alt="изображение" src="https://github.com/user-attachments/assets/665f7f02-4869-46ab-bb65-6ffe83ca36c2" />
+<img width="1771" height="110" alt="Снимок экрана от 2026-12-03 15-15-52" src="https://github.com/user-attachments/assets/6727dc88-2738-485b-9d62-5615e9ef7fad" />
 
-- `WaveFox.HorizontalTabs.AttachedTabs` > true
-  - `WaveFox.HorizontalTabs.AttachedTabs.Shape` > 1 or 2 or 3 or 4
-    - `WaveFox.HorizontalTabs.AttachedTabs.Shape.Mode` > 1 or 2
+- `WaveFox.HorizontalTabs.AttachedTabs` + `WaveFox.Toolbar.Roundings`
+  - `WaveFox.HorizontalTabs.AttachedTabs.Shape` > 1 or 2 or 3 or 4 or 5
 
 ### Windows / Linux / MacOS System Theme
 Requires OS with transparency support. Works only with the system theme.
-![Снимок5](https://github.com/QNetITQ/WaveFox/assets/85301851/3b4dcfc8-217d-48a1-aba7-1621f9375f67)
+<img width="1779" height="104" alt="Снимок экрана от 2026-12-03 15-33-02" src="https://github.com/user-attachments/assets/5d64ad66-eadf-45ba-b93b-839211be75a2" />
 
 - `WaveFox.HorizontalTabs.OS.SystemTheme` and `browser.theme.native-theme`
 - `WaveFox.VerticalTabs.OS.SystemTheme`   and `browser.theme.native-theme`
 
 ### Toolbar Roundings
-Ability to control the rounding of browser bar elements.
-<img width="1778" height="120" alt="изображение" src="https://github.com/user-attachments/assets/ec10f079-fabc-4bdf-bfa5-ccd3125d5792" />
-
 - `WaveFox.Toolbar.Roundings` > 1 or 2 or 3 or 4 or 5
 
 ### Tab Separators
-![изображение](https://user-images.githubusercontent.com/85301851/152351312-f6ad4578-e7d5-40b7-8b2d-49388a750f54.png)
-
-- `WaveFox.HorizontalTabs.Tabs.Separators` > 1 or 2
+- `WaveFox.HorizontalTabs.Tabs.Separators`
 
 ### Tab Bar Shadows
-![изображение](https://user-images.githubusercontent.com/85301851/152011749-4d5619b3-0fd8-40f9-a3dc-96be31839971.png)
-
 - `WaveFox.HorizontalTabs.Tabs.Shadows`
+
+### Drag Space
+- `WaveFox.HorizontalTabs.AttachedTabs.DragSpace` > 1 or 2
 
 ### Icons (firefox-csshacks / Lepton) / (Horizontal and Vertical tabs)
 This is third-party code. I will update this code according to the original source.
@@ -88,10 +65,17 @@ The keys below are relevant only for the second option.
   - `userChrome.icon.menu.full`
   - `userChrome.icon.global_menu.mac`
 
-### Drag Space
-![изображение](https://user-images.githubusercontent.com/85301851/152680229-43547df0-1d2c-4384-b024-950e7aa56ca6.png)
+### User Styles
+Go to the "chrome" folder, add the desired styles to the appropriate files, and enable the key/s specified below. Please note that this files has maximum execution priority. It will overwrite all styles, regardless of selector specificity. I make no guarantees of compatibility and will not resolve any style conflicts you may encounter.
 
-- `WaveFox.HorizontalTabs.AttachedTabs.DragSpace` > 1 or 2 or 3
+<img width="1920" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/75f22204-0c5d-4c68-a38b-b8ff9f7986fe" />
+
+- `WaveFox.HorizontalTabs.UserStyles`
+- `WaveFox.VerticalTabs.UserStyles`
+
+You can also add styles directly to the "userChrome.css". Just do whatever is most convenient for you.
+
+----
 
 </details>
 
