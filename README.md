@@ -28,7 +28,7 @@ You can also add styles directly to the "userChrome.css". Just do whatever is mo
 
 ### Tab Shapes
 This setting makes tabs one with the browser toolbar. Depends on the corner rounding settings or custom tab shapes.
-<img width="1920" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/05752c2b-dc01-402f-a04b-3377cbd5fded" />
+<img width="1771" height="110" alt="Снимок экрана от 2026-12-03 15-15-52" src="https://github.com/user-attachments/assets/6727dc88-2738-485b-9d62-5615e9ef7fad" />
 
 - `WaveFox.HorizontalTabs.AttachedTabs` + `WaveFox.Toolbar.Roundings`
   - `WaveFox.HorizontalTabs.AttachedTabs.Shape` > 1 or 2 or 3 or 4 or 5
