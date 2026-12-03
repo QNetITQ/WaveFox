@@ -35,26 +35,27 @@ This setting makes tabs one with the browser toolbar. Depends on the corner roun
 
 ### Windows / Linux / MacOS System Theme
 Requires OS with transparency support. Works only with the system theme.
-![Снимок5](https://github.com/QNetITQ/WaveFox/assets/85301851/3b4dcfc8-217d-48a1-aba7-1621f9375f67)
+<img width="1779" height="104" alt="Снимок экрана от 2026-12-03 15-33-02" src="https://github.com/user-attachments/assets/5d64ad66-eadf-45ba-b93b-839211be75a2" />
 
 - `WaveFox.HorizontalTabs.OS.SystemTheme` and `browser.theme.native-theme`
 - `WaveFox.VerticalTabs.OS.SystemTheme`   and `browser.theme.native-theme`
 
 ### Toolbar Roundings
 Ability to control the rounding of browser bar elements.
-<img width="1778" height="120" alt="изображение" src="https://github.com/user-attachments/assets/ec10f079-fabc-4bdf-bfa5-ccd3125d5792" />
 
 - `WaveFox.Toolbar.Roundings` > 1 or 2 or 3 or 4 or 5
 
 ### Tab Separators
-![изображение](https://user-images.githubusercontent.com/85301851/152351312-f6ad4578-e7d5-40b7-8b2d-49388a750f54.png)
 
 - `WaveFox.HorizontalTabs.Tabs.Separators`
 
 ### Tab Bar Shadows
-![изображение](https://user-images.githubusercontent.com/85301851/152011749-4d5619b3-0fd8-40f9-a3dc-96be31839971.png)
 
 - `WaveFox.HorizontalTabs.Tabs.Shadows`
+
+### Drag Space
+
+- `WaveFox.HorizontalTabs.AttachedTabs.DragSpace` > 1 or 2
 
 ### Icons (firefox-csshacks / Lepton) / (Horizontal and Vertical tabs)
 This is third-party code. I will update this code according to the original source.
@@ -77,11 +78,6 @@ The keys below are relevant only for the second option.
   - `userChrome.icon.account_label_to_right`
   - `userChrome.icon.menu.full`
   - `userChrome.icon.global_menu.mac`
-
-### Drag Space
-![изображение](https://user-images.githubusercontent.com/85301851/152680229-43547df0-1d2c-4384-b024-950e7aa56ca6.png)
-
-- `WaveFox.HorizontalTabs.AttachedTabs.DragSpace` > 1 or 2
 
 </details>
 
