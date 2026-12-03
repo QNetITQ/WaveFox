@@ -68,6 +68,8 @@ The keys below are relevant only for the second option.
 ### User Styles
 Go to the "chrome" folder, add the desired styles to the appropriate files, and enable the key/s specified below. Please note that this files has maximum execution priority. It will overwrite all styles, regardless of selector specificity. I make no guarantees of compatibility and will not resolve any style conflicts you may encounter.
 
+<img width="1920" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/75f22204-0c5d-4c68-a38b-b8ff9f7986fe" />
+
 - `WaveFox.HorizontalTabs.UserStyles`
 - `WaveFox.VerticalTabs.UserStyles`
 
