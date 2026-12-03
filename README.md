@@ -73,6 +73,8 @@ Go to the "chrome" folder, add the desired styles to the appropriate files, and 
 
 You can also add styles directly to the "userChrome.css". Just do whatever is most convenient for you.
 
+----
+
 </details>
 
 <details>
