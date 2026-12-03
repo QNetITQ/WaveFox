@@ -18,16 +18,7 @@
 
 ## Optional
 
-### User Styles
-Go to the "chrome" folder, add the desired styles to the appropriate files, and enable the key/s specified below. Please note that this files has maximum execution priority. It will overwrite all styles, regardless of selector specificity. I make no guarantees of compatibility and will not resolve any style conflicts you may encounter.
-
-- `WaveFox.HorizontalTabs.UserStyles`
-- `WaveFox.VerticalTabs.UserStyles`
-
-You can also add styles directly to the "userChrome.css". Just do whatever is most convenient for you.
-
 ### Tab Shapes
-This setting makes tabs one with the browser toolbar. Depends on the corner rounding settings or custom tab shapes.
 <img width="1771" height="110" alt="Снимок экрана от 2026-12-03 15-15-52" src="https://github.com/user-attachments/assets/6727dc88-2738-485b-9d62-5615e9ef7fad" />
 
 - `WaveFox.HorizontalTabs.AttachedTabs` + `WaveFox.Toolbar.Roundings`
@@ -41,20 +32,15 @@ Requires OS with transparency support. Works only with the system theme.
 - `WaveFox.VerticalTabs.OS.SystemTheme`   and `browser.theme.native-theme`
 
 ### Toolbar Roundings
-Ability to control the rounding of browser bar elements.
-
 - `WaveFox.Toolbar.Roundings` > 1 or 2 or 3 or 4 or 5
 
 ### Tab Separators
-
 - `WaveFox.HorizontalTabs.Tabs.Separators`
 
 ### Tab Bar Shadows
-
 - `WaveFox.HorizontalTabs.Tabs.Shadows`
 
 ### Drag Space
-
 - `WaveFox.HorizontalTabs.AttachedTabs.DragSpace` > 1 or 2
 
 ### Icons (firefox-csshacks / Lepton) / (Horizontal and Vertical tabs)
@@ -78,6 +64,14 @@ The keys below are relevant only for the second option.
   - `userChrome.icon.account_label_to_right`
   - `userChrome.icon.menu.full`
   - `userChrome.icon.global_menu.mac`
+
+### User Styles
+Go to the "chrome" folder, add the desired styles to the appropriate files, and enable the key/s specified below. Please note that this files has maximum execution priority. It will overwrite all styles, regardless of selector specificity. I make no guarantees of compatibility and will not resolve any style conflicts you may encounter.
+
+- `WaveFox.HorizontalTabs.UserStyles`
+- `WaveFox.VerticalTabs.UserStyles`
+
+You can also add styles directly to the "userChrome.css". Just do whatever is most convenient for you.
 
 </details>
 
